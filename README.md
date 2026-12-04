@@ -82,7 +82,7 @@ The project utilizes multiple APIs, including AbuseIPDB and SecurityTrails, and 
 
 1. Clone the repository:
 ```console
-git clone https://github.com/your-repo-name/IP-Analyzer.git
+git clone https://github.com/navajonathan29/IP_Domain_Analyzer.git
 cd IP-Analyzer
 ```
 2. Install dependencies:
